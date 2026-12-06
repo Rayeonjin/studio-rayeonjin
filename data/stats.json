@@ -1,6 +1,6 @@
 {
   "org": "Rayeonjin",
-  "generatedAt": "2026-12-05T20:25:49.250Z",
+  "generatedAt": "2026-12-06T20:27:07.281Z",
   "totals": {
     "works": 3,
     "versions": 19,
@@ -8,13 +8,6 @@
     "lastPush": "2026-11-17T16:45:22Z"
   },
   "weekly": [
-    {
-      "weekStart": "2026-09-13T15:00:00.000Z",
-      "total": 3,
-      "byRepo": {
-        "Catoshi": 3
-      }
-    },
     {
       "weekStart": "2026-09-20T15:00:00.000Z",
       "total": 0,
@@ -84,6 +77,11 @@
     },
     {
       "weekStart": "2026-11-29T15:00:00.000Z",
+      "total": 0,
+      "byRepo": {}
+    },
+    {
+      "weekStart": "2026-12-06T15:00:00.000Z",
       "total": 0,
       "byRepo": {}
     }
